@@ -1,0 +1,11 @@
+name: SupplyChain
+
+plugins:
+  - name: vyper
+
+vyper:
+  version: 0.3.10
+
+ethereum:
+  local:
+    default_provider: geth

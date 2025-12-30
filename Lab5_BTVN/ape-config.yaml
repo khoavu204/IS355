@@ -1,0 +1,10 @@
+name: DCC_NFT
+
+plugins:
+  - name: vyper
+  - name: pytest
+
+default_ecosystem: ethereum
+
+ethereum:
+  default_network: local
